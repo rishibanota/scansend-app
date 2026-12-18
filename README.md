@@ -39,3 +39,9 @@ All file transfers happen strictly over your local Wi-Fi network between your de
 ScanSend is a local Wi-Fi file transfer utility. Users are solely responsible for ensuring they have the rights and permissions for any files or APKs transferred or installed.
 
 - Privacy Policy: https://rishienterprises.pages.dev
+
+## Video Tutorial & Mirrors
+
+- **YouTube Demo / Tutorial:** https://www.youtube.com/watch?v=i_HFgcZduuk (Shorts: https://youtube.com/shorts/i_HFgcZduuk)
+- **itch.io Free Mirror:** https://rishigamer20062.itch.io/scansend-qr-file-apk-transfer
+- **Setup Guide & Screenshots:** https://maharashtrahscbooks.blogspot.com/2026/12/blog-post.html
