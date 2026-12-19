@@ -1,5 +1,7 @@
 # ScanSend — Zero-Install QR File & APK Transfer
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 **ScanSend** turns your Android phone, tablet, Fire Tablet, or TV into an instant local Wi-Fi file transfer receiver — **no companion app required on the sender**.
 
 Open ScanSend, scan the QR code with any iPhone, Android, Windows, or Mac camera, and send files, APKs, or links straight from Chrome or Safari.
